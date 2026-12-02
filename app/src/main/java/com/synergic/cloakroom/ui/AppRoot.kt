@@ -122,6 +122,9 @@ private fun MainNavHost(session: UserSession) {
                 onChangePassword = { nav.navigate(Routes.CHANGE_PASSWORD) },
             )
         }
+        composable(Routes.CHANGE_PASSWORD) {
+            ChangePasswordScreen(forced = false, onDone = { nav.popBackStack() })
+        }
         composable(Routes.BAGS) {
             BagsInStoreScreen(
                 onBack = { nav.popBackStack() },
